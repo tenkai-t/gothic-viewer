@@ -197,7 +197,7 @@ manager.onProgress = (url, loaded, total) => {
 };
 
 const loader = new GLTFLoader(manager);
-loader.load('gothic.glb?v=20261130-2', (gltf) => {
+loader.load('gothic.glb?v=20261130-3', (gltf) => {
   const model = gltf.scene;
   model.traverse((o) => {
     if (o.isMesh) {
